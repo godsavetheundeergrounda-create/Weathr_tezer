@@ -1,0 +1,67 @@
+{
+  "cities": [
+    {
+      "city": "Ekaterinburg",
+      "slug": "ekaterinburg",
+      "lat": 56.8389,
+      "lon": 60.6057,
+      "timezone": "Asia/Yekaterinburg"
+    },
+    {
+      "city": "Moscow",
+      "slug": "moscow",
+      "lat": 55.7558,
+      "lon": 37.6173,
+      "timezone": "Europe/Moscow"
+    },
+    {
+      "city": "Saint Petersburg",
+      "slug": "saint_petersburg",
+      "lat": 59.9311,
+      "lon": 30.3609,
+      "timezone": "Europe/Moscow"
+    },
+    {
+      "city": "Berlin",
+      "slug": "berlin",
+      "lat": 52.52437,
+      "lon": 13.41053,
+      "timezone": "Europe/Berlin"
+    },
+    {
+      "city": "Yekaterinburg",
+      "slug": "yekaterinburg",
+      "lat": 56.85733,
+      "lon": 60.61529,
+      "timezone": "Asia/Yekaterinburg"
+    },
+    {
+      "city": "Saratov",
+      "slug": "saratov",
+      "lat": 51.54048,
+      "lon": 45.9901,
+      "timezone": "Europe/Saratov"
+    },
+    {
+      "city": "Tomsk",
+      "slug": "tomsk",
+      "lat": 56.50049,
+      "lon": 84.98216,
+      "timezone": "Asia/Tomsk"
+    },
+    {
+      "city": "Amsterdam",
+      "slug": "amsterdam",
+      "lat": 52.37403,
+      "lon": 4.88969,
+      "timezone": "Europe/Amsterdam"
+    },
+    {
+      "city": "Tokyo",
+      "slug": "tokyo",
+      "lat": 35.6895,
+      "lon": 139.69171,
+      "timezone": "Asia/Tokyo"
+    }
+  ]
+}

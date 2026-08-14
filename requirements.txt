@@ -1,0 +1,13 @@
+--extra-index-url https://download.pytorch.org/whl/cpu
+
+pandas
+numpy
+requests
+scikit-learn
+statsmodels
+joblib
+fastapi
+uvicorn[standard]
+pydantic
+streamlit
+torch==2.13.0+cpu
